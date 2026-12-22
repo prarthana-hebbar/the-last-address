@@ -1,0 +1,4 @@
+.scpct{position:absolute;transform:translate(-50%,-100%);z-index:6;pointer-events:none;padding:2px 9px;border-radius:10px;background:rgba(15,10,6,.78);border:1px solid rgba(240,210,150,.55);color:#f3dfae;font-size:13px;white-space:nowrap}
+.sccloth{position:fixed;z-index:30;pointer-events:none;font-size:38px;line-height:1;display:none;transform:translate(-50%,-50%);filter:drop-shadow(0 3px 4px rgba(0,0,0,.6))}
+body.scrubbing #inv .sl:not(.sel){display:none}
+body.bag-r #inv{left:auto;right:8px;max-width:46vw;justify-content:flex-end}

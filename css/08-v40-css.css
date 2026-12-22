@@ -1,0 +1,12 @@
+/* ===== v40: the bag is one scrolling row, so a full bag no longer covers doors, drawers and surfaces ===== */
+#inv{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;max-width:min(calc(100vw - 16px),max(250px,31vw));scrollbar-width:thin;scrollbar-color:rgba(217,169,90,.6) transparent;touch-action:pan-x;overscroll-behavior:contain}
+#inv .sl,#inv small{flex:none}
+@media (max-aspect-ratio:4/5){#inv{max-width:calc(100vw - 16px)}}
+body.bag-r #inv{justify-content:flex-start;max-width:46vw}
+/* tall clock on small screens: wheels stay inside the card, and "Try the catch" is visible without scrolling */
+@media(max-width:360px){.cwl{gap:6px}.cw{padding:6px 3px}}
+@media(max-height:480px){.cwl{margin:6px 0 2px}.cw{gap:3px;padding:4px 6px}.cw span{font-size:28px}.card .cw .bt{min-height:28px}#cx{margin:4px 0;min-height:18px}}
+@media (max-aspect-ratio:4/5){.hs.go.low i{top:20%}}
+/* phone top bar: the Journal label no longer spills over its neighbours; the room name gets its own line on the narrowest screens */
+@media(max-width:600px){#top{gap:4px;padding-left:4px;padding-right:4px}#top>.hb:not(#loc){flex:none;min-width:34px;padding:0}#top>#jr.hb{font-size:13.5px;padding:0 9px!important}}
+@media(max-width:430px){#top{flex-wrap:wrap}#top>#prog{margin-left:4px}#top>#eye{margin-left:auto}#top>#loc{order:9;max-width:70%;height:36px}#sv{top:calc(94px + env(safe-area-inset-top,0px))}}

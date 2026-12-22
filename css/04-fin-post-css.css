@@ -1,0 +1,13 @@
+/* ===== After the ending: "Still wanna explore around?" Additive; same type and button style as the card and the title screen. ===== */
+#fin-post{--u:min(1vh,.56vw);position:absolute;inset:0;z-index:6;display:none;flex-direction:column;align-items:center;justify-content:center;padding:24px 16px;box-sizing:border-box;background:#000;opacity:0;transition:opacity 1.6s;text-align:center;overflow:auto}
+#fin-post.on{display:flex}
+#fin-post.show{opacity:1}
+#fin-post .fp-v{display:none;flex-direction:column;align-items:center;gap:clamp(14px,3vh,30px);margin:auto 0}
+#fin-post:not(.bye) .fp-ask{display:flex}
+#fin-post.bye .fp-bye{display:flex}
+#fin-post .fp-card p{margin:.2em 0;font-family:var(--fd);font-size:clamp(22px,3.6vmin,38px);letter-spacing:.06em;color:#eadcb8;opacity:.6}
+#fin-post .fp-q{margin:0;font-family:var(--fd);font-weight:400;font-size:clamp(24px,4vmin,42px);letter-spacing:.05em;line-height:1.25;color:#f6dfa8;text-shadow:0 0 18px rgba(246,223,168,.35)}
+#fin-post .fp-row{display:flex;flex-wrap:wrap;gap:clamp(10px,2vh,18px);justify-content:center}
+#fin-post .tt-btn{min-width:min(78vw,calc(var(--u)*27))}
+#fin-post .fp-bye p{margin:0;font-style:italic;opacity:.85;font-size:clamp(17px,2.4vmin,24px)}
+body.fin-post #ov{z-index:120}

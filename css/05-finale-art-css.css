@@ -1,0 +1,8 @@
+/* ===== FINALE · ILLUSTRATED CHARACTERS: additive. Applies only to figures that carry the .art class; the SVG silhouettes remain as the fallback. ===== */
+.f-fig.art{filter:drop-shadow(0 .5vmin .7vmin rgba(0,0,0,.5));transform:translate(-50%,-100%) translateY(calc((1 - var(--sy,1))*18%)) rotate(calc((1 - var(--sy,1))*-16deg)) scale(calc(1 - (1 - var(--sy,1))*.5))}
+.f-fig.art.s{filter:drop-shadow(0 .5vmin .7vmin rgba(0,0,0,.5))}
+.f-fig.art img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain;pointer-events:none;user-select:none;-webkit-user-drag:none;filter:brightness(.84) saturate(.92);transition:filter 3s}
+#fin-frame.lit .f-fig.art img{filter:brightness(1.02) saturate(1.05) sepia(.18)}
+.f-fig.art svg.art-ov{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.f-fig.art .sib-doll{fill:#b04a30;stroke:#3a1b10;stroke-width:.9;stroke-linejoin:round}
+.f-fig.art.walk img,.f-fig.art.walk svg.art-ov{animation:fbob 1.1s ease-in-out infinite alternate}

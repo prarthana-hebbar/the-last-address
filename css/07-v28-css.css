@@ -1,0 +1,11 @@
+/* ===== v28: Main Hall clock cue, number wheels, note ink ===== */
+.clk-cue{position:absolute;left:65.4%;top:50.4%;width:2.9%;height:5.8%;pointer-events:none;z-index:2;border-radius:50%;mix-blend-mode:screen;opacity:0;background:radial-gradient(ellipse at 50% 50%,rgba(255,226,150,.6),rgba(255,214,130,.2) 46%,transparent 72%);animation:clkg 6s ease-in-out infinite}
+@keyframes clkg{0%,62%,100%{opacity:0}78%{opacity:.9}90%{opacity:.25}}
+body.rm .clk-cue{animation:none;opacity:.28}
+@media(prefers-reduced-motion:reduce){.clk-cue{animation:none;opacity:.28}}
+.cwl{display:flex;gap:14px;justify-content:center;margin:14px 0 6px}
+.cw{display:flex;flex-direction:column;align-items:center;gap:6px;padding:8px 6px;border:1px solid #a47c43;border-radius:8px;background:linear-gradient(#1c1209,#2e1d0f);box-shadow:inset 0 0 12px #000a}
+.cw span{font-family:var(--fd);font-size:44px;line-height:1;min-width:1.1em;text-align:center;color:#f3dfae}
+.card .cw .bt{margin:0;padding:2px 14px;min-height:36px;font-size:16px}
+.cw.on{border-color:#ffe29a;box-shadow:0 0 12px #ffd37a66,inset 0 0 12px #000a}
+.hw.big{font-size:32px;letter-spacing:.3em;text-align:center;color:#7a2418;margin:.5em 0 .2em}
